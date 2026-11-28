@@ -5,5 +5,4 @@ Hop Brook [Patrick Zephyr](https://www.patrickzephyrphoto.com/)
 
 ![](images/hopp-brook-sunrise2.jpg)
 
-
 This is a rendering of files from the [course repository](https://github.com/jeffreyblanchard/EvoGeno2027) for Evolutionary Genomics & Bioinformatics taught at the University of Massachusetts Amherst by [Prof. Jeffrey Blanchard](https://jeffreyblanchard.github.io/lab/).
