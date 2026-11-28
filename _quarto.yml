@@ -12,8 +12,6 @@ website:
         text: Syllabus
       - href: schedule.qmd
         text: Schedule
-      - href: labs.qmd
-        text: Labs
 
 format:
   html:
