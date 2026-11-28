@@ -4,13 +4,13 @@ title: "Syllabus"
 
 **BIOLOGY 476 : Evolutionary Genomics & Bioinformatics**
 
-![[Joint Genome Institute Mural - artist Nigel Sussman](https://jgi.doe.gov/science-stories/jgi25) ](images/JGI_MuralImage.png)
+![[Joint Genome Institute Mural - artist Nigel Sussman](https://jgi.doe.gov/science-stories/jgi25)](images/JGI_MuralImage.png)
 
 **SPRIN SEMESTER 2027**
 
 ## **Course Description**
 
-This laboratory course will teach practical reproducible research skills for analyzing metagenomic data in the R statistical programming language and using bioinformatics software.  We will work on computer nodes available through the Massachusetts Green High Performance Computing Center. Topics include genome structure and evolution, microbiomes, metagenomes and environmental DNA sequencing. No prior computing skills are required.  
+This laboratory course will teach practical reproducible research skills for analyzing metagenomic data in the R statistical programming language and using bioinformatics software. We will work on computer nodes available through the Massachusetts Green High Performance Computing Center. Topics include genome structure and evolution, microbiomes, metagenomes and environmental DNA sequencing. No prior computing skills are required.
 
 ## **Learning Goals**
 
@@ -18,31 +18,31 @@ The course supports Biology learning goals listed on our [departmental web site]
 
 The perspectives gained include:
 
--   New insights into "how one thinks" about a problem, in particular about the depth and large scale of analyses possible with bioinformatics skills that makes seemingly intractable hypotheses testable.
+- New insights into "how one thinks" about a problem, in particular about the depth and large scale of analyses possible with bioinformatics skills that makes seemingly intractable hypotheses testable.
 
--   An understanding of the interconnectedness of knowledge through working with genome annotation derived in large part from model systems.
+- An understanding of the interconnectedness of knowledge through working with genome annotation derived in large part from model systems.
 
--   Confidence in oneself as a College-Trained Biologist through hands-on bioinformatic labs that emphasize problem solving.
+- Confidence in oneself as a College-Trained Biologist through hands-on bioinformatic labs that emphasize problem solving.
 
--   A realization of the impact biological science can have on the environment and society.
+- A realization of the impact biological science can have on the environment and society.
 
--   A consciousness of the need for clearly communicating and documenting code.
+- A consciousness of the need for clearly communicating and documenting code.
 
--   An ability to understand different solutions to the same problem.
+- An ability to understand different solutions to the same problem.
 
 The skills acquired include: 
 
--   Applying quantitative reasoning to biological questions through analyzing data using statistical methods, constructing graphs and interpreting the results in their biological context. 
+- Applying quantitative reasoning to biological questions through analyzing data using statistical methods, constructing graphs and interpreting the results in their biological context. 
 
--   Communicating ideas and arguments effectively through class presentations and a final project.
+- Communicating ideas and arguments effectively through class presentations and a final project.
 
--   Providing constructive feedback on written assignments and oral presentations.
+- Providing constructive feedback on written assignments and oral presentations.
 
 Dispositions developed:
 
--   The skills to become a lifelong, self-directed learner.
+- The skills to become a lifelong, self-directed learner.
 
--   Value diverse perspectives in biology; identify how racism, bias, and exclusion impedes effective engagement and participation in science and society; and help to create inclusive learning and working environments.
+- Value diverse perspectives in biology; identify how racism, bias, and exclusion impedes effective engagement and participation in science and society; and help to create inclusive learning and working environments.
 
 The development of these perspectives and skills will increase your competitiveness for internships, jobs, graduate programs and professional schools.
 
@@ -63,11 +63,11 @@ pronouns: he/him or they/them
 
 **Course Materials** This course will leverage 2nd edition of R for Data Science which is available on line for free - <https://r4ds.hadley.nz/>. We will use RStudio through the OpenOnDemand interactive application on Unity, a collaborative, multi-institutional high-performance computing cluster. Data from the National Ecological Observatory Network (NEON) will be used in many of the weekly labs. Other course materials may include primary research articles, scientific reviews, tutorials, videos, podcasts, Ted Talks, newspaper articles and other materials.\
 \
-**Canvas** On the Canvas site for this class ([https://umamherst.instructure.com/courses/ ) is a posting of this syllabus, the detailed lecture and reading schedule, due dates, and links to more information.
+**Canvas** On the Canvas site for this class (\[https://umamherst.instructure.com/courses/ ) is a posting of this syllabus, the detailed lecture and reading schedule, due dates, and links to more information.
 
 **Course Github** The course materials include the labs and the necessary data files are available on Github - https://jeffreyblanchard.github.io/EvoGen2027/ This ensures you can continue to use the labs and data in later courses and after you graduate from UMass. It also makes it easy for me to update labs on the fly during class.
 
-**Discord** For discussion and posting questions to me and the class - Invite link - <> (you don't need to use your real name.
+**Discord** For discussion and posting questions to me and the class - Invite link - \<\> (you don't need to use your real name.
 
 ## **Grading**
 
