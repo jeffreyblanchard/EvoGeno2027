@@ -1,8 +1,9 @@
 ---
 title: "Evolutionary Genomics & Bioinformatics Spring 2027"
 ---
-"Metagnomes! They're always on hand to help with mining sequence from those complicated microbiomes" - [redpenblackpen by Jason McDermott](https://www.instagram.com/redpenblackpen/)
+Hop Brook [Patrick Zephyr](https://www.patrickzephyrphoto.com/)
 
-![](images/redpenblackpen_metagnomes.png)
+![](images/hopp-brook-sunrise2.jpg)
+
 
 This is a rendering of files from the [course repository](https://github.com/jeffreyblanchard/EvoGeno2027) for Evolutionary Genomics & Bioinformatics taught at the University of Massachusetts Amherst by [Prof. Jeffrey Blanchard](https://jeffreyblanchard.github.io/lab/).

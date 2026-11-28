@@ -1,9 +1,9 @@
 ---
 title: "Schedule"
 ---
-Hop Brook [Patrick Zephyr](https://www.patrickzephyrphoto.com/)
+"Metagnomes! They're always on hand to help with mining sequence from those complicated microbiomes" - [redpenblackpen by Jason McDermott](https://www.instagram.com/redpenblackpen/)
 
-![](images/hopp-brook-sunrise2.jpg)
+![](images/redpenblackpen_metagnomes.png)
 
 | Date | Day | Topic |
 |--|-|-----------|
