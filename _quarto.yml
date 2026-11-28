@@ -1,0 +1,32 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "EvoGeno"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: syllabus.qmd
+        text: Syllabus
+      - href: schedule.qmd
+        text: Schedule
+      - href: labs.qmd
+        text: Labs
+
+format:
+  html:
+    toc: true
+    toc_float: true
+    code-fold: true
+    code-summary: "R code"
+    embed-resources: true
+    theme: yeti
+    css: styles.css
+
+editor: source
+
+execute:
+  warning: false
+  message: false
