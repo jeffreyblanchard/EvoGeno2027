@@ -11,14 +11,14 @@
     "href": "syllabus.html",
     "title": "Syllabus",
     "section": "",
-    "text": "BIOLOGY 476 : Evolutionary Genomics & Bioinformatics\nJoint Genome Institute Mural Nigel Sussman\nSPRIN SEMESTER 2027"
+    "text": "BIOLOGY 476: Evolutionary Genomics & Bioinformatics SPRING SEMESTER 2027\nJoint Genome Institute Mural by Nigel Sussman"
   },
   {
     "objectID": "syllabus.html#course-description",
     "href": "syllabus.html#course-description",
     "title": "Syllabus",
     "section": "Course Description",
-    "text": "Course Description\nThis laboratory course will teach practical reproducible research skills for analyzing metagenomic data in the R statistical programming language and using bioinformatics software. We will work on computer nodes available through the Massachusetts Green High Performance Computing Center. Topics include genome structure and evolution, microbiomes, metagenomes and environmental DNA sequencing. No prior computing skills are required."
+    "text": "Course Description\nAn investigation of microbial ecology and evolution using real-world genomic datasets from the National Ecological Observatory Network (NEON), including sites adjacent to the Quabbin Reservoir. Students will develop and test biological hypotheses, analyze metagenomic and environmental time-series data, and communicate research findings using R, bioinformatics tools, high-performance computing, and AI-assisted workflows. The course emphasizes computational literacy, scientific reasoning, reproducible research, and the interpretation of genomic data in ecological and evolutionary contexts. Students work collaboratively on a semester-long research project that culminates in professional scientific presentations and a manuscript-style report."
   },
   {
     "objectID": "syllabus.html#learning-goals",
@@ -32,21 +32,21 @@
     "href": "syllabus.html#when-and-where",
     "title": "Syllabus",
     "section": "When and Where",
-    "text": "When and Where\nLabs: Mondays 1:25pm - 2:15pm and Wednesday 1:25pm - 4:15pm in Morrill III 311\nHelp Sessions: Tuesdays 10:00-11:00 and Fridays 12:30-1:30 in person at Morrill III 409 or on Zoom\nContact Information\nInstructor: Prof. Jeffrey Blanchard\nOffice: Morrill III 409\nOffice hours:  If you would like to meet with me, please schedule an appointment. I am easily reachable through email.\nEmail: jlb@umass.edu\nTel: 577-2130\npronouns: he/him or they/them\nCourse Materials This course will leverage 2nd edition of R for Data Science which is available on line for free - https://r4ds.hadley.nz/. We will use RStudio through the OpenOnDemand interactive application on Unity, a collaborative, multi-institutional high-performance computing cluster. Data from the National Ecological Observatory Network (NEON) will be used in many of the weekly labs. Other course materials may include primary research articles, scientific reviews, tutorials, videos, podcasts, Ted Talks, newspaper articles and other materials.\n\nCanvas On the Canvas site for this class ([https://umamherst.instructure.com/courses/ ) is a posting of this syllabus, the detailed lecture and reading schedule, due dates, and links to more information.\nCourse Github The course materials include the labs and the necessary data files are available on Github - https://jeffreyblanchard.github.io/EvoGen2027/ This ensures you can continue to use the labs and data in later courses and after you graduate from UMass. It also makes it easy for me to update labs on the fly during class.\nDiscord For discussion and posting questions to me and the class - Invite link - &lt;&gt; (you don’t need to use your real name."
+    "text": "When and Where\nMonday (50 min): 1:25pm – 2:15pm, Morrill III 311\nWednesday (3 hr lab): 1:25pm – 4:15pm, Morrill III 311\nOffice Hours: Tuesdays 10:00–11:00 and Fridays 12:30–1:30 in Morrill III 409 or on Zoom\nContact Information\nInstructor: Prof. Jeffrey Blanchard\nOffice: Morrill III 409\nEmail: jlb@umass.edu\nTel: 577-2130\nPronouns: he/him or they/them\nIf you would like to meet, please schedule an appointment. I am easily reachable by email."
   },
   {
     "objectID": "syllabus.html#grading",
     "href": "syllabus.html#grading",
     "title": "Syllabus",
     "section": "Grading",
-    "text": "Grading\nExpectations.  Up to 1.5 hrs reading/preparation for each class. Attendance at each class. Participation in class discussions, chat and forums. I will monitor chat and forums for adhere to the course code of conduct, but will not otherwise directly comment as these are student forums. Questions and issues may be further addressed in course discussions. \nTo be added.\nThere is no final exam.\n\n\n\nGrade\nPercent\n\n\n\n\nA\n93\n\n\nA-\n90\n\n\nB+\n87\n\n\nB\n83\n\n\nB-\n80\n\n\nC+\n77\n\n\nC\n73\n\n\nC-\n70\n\n\nD+\n67\n\n\nD\n63\n\n\n\nProblems Sets. The R-based problems will take 2-4 hrs to complete (including class time). The problem sets are due on Canvas at the beginning of the next lab class. The labs are cumulative, so it is difficult to work on the next lab without having completed the previous lab. 2 points will be deducted for each day (or fraction there of that it is late) unless you have previously contacted me about an extension.\nAttendance and Participation. You are expected to have read/view the assigned material prior to class. You are encouraged to ask questions during class and many classes will have a discussion component. I will call directly on students to foster participation."
+    "text": "Grading\nExpectations: Up to 1.5 hours of reading or preparation before each class session. Attendance at each class. Participation in Monday discussions and Wednesday labs. There is no final exam — the Research Symposium (Lab 13, May 12) serves as the final assessment.\n\n\n\nComponent\nWeight\n\n\n\n\nWeekly lab assignments (Labs 1–11)\n30%\n\n\nParticipation and in-class work\n10%\n\n\nGroup project: code and reproducibility\n15%\n\n\nGroup project: written report or manuscript section\n25%\n\n\nGroup project: oral presentation (Symposium)\n10%\n\n\nPeer evaluation\n10%\n\n\n\n\n\n\nGrade\nPercent\n\n\n\n\nA\n93\n\n\nA-\n90\n\n\nB+\n87\n\n\nB\n83\n\n\nB-\n80\n\n\nC+\n77\n\n\nC\n73\n\n\nC-\n70\n\n\nD+\n67\n\n\nD\n63\n\n\n\nLab Assignments. Labs take 2–4 hours to complete including class time. Assignments are submitted on Canvas as rendered HTML or PDF at the beginning of the next lab session. Labs are cumulative — completing each lab on time is essential. Two points are deducted for each day (or fraction thereof) an assignment is late unless you have contacted me in advance about an extension.\nAttendance and Participation. You are expected to have read or viewed assigned materials before class. Many Monday sessions involve structured table discussions — participation is expected. I will call on students directly to foster engagement."
   },
   {
     "objectID": "syllabus.html#accommodation-statement",
     "href": "syllabus.html#accommodation-statement",
     "title": "Syllabus",
     "section": "Accommodation Statement",
-    "text": "Accommodation Statement\nThe University of Massachusetts Amherst is committed to providing an equal educational opportunity for all students.  If you have a documented physical, psychological, or learning disability on file with Disability Services (DS), you may be eligible for reasonable academic accommodations to help you succeed in this course.  If you have a documented disability that requires an accommodation, please notify me within the first two weeks of the semester so that we may make appropriate arrangements.  For further information, please visit Disability Services (https://www.umass.edu/disability/)"
+    "text": "Accommodation Statement\nThe University of Massachusetts Amherst is committed to providing an equal educational opportunity for all students. If you have a documented physical, psychological, or learning disability on file with Disability Services (DS), you may be eligible for reasonable academic accommodations. Please notify me within the first two weeks of the semester so that we may make appropriate arrangements. For further information, please visit Disability Services."
   },
   {
     "objectID": "syllabus.html#academic-honesty-statement",
@@ -67,7 +67,7 @@
     "href": "syllabus.html#title-ix-statement",
     "title": "Syllabus",
     "section": "Title IX Statement",
-    "text": "Title IX Statement\nIn accordance with Title IX of the Education Amendments of 1972 that prohibits gender-based discrimination in educational settings that receive federal funds, the University of Massachusetts Amherst is committed to providing a safe learning environment for all students, free from all forms of discrimination, including sexual assault, sexual harassment, domestic violence, dating violence, stalking, and retaliation. This includes interactions in person or online through digital platforms and social media. Title IX also protects against discrimination on the basis of pregnancy, childbirth, false pregnancy, miscarriage, abortion, or related conditions, including recovery. There are resources here on campus to support you. A summary of the available Title IX resources (confidential and non-confidential) can be found at the following link: https://www.umass.edu/titleix/resources. You do not need to make a formal report to access them. If you need immediate support, you are not alone. Free and confidential support is available 24 hours a day / 7 days a week / 365 days a year at the SASA Hotline 413-545-0800."
+    "text": "Title IX Statement\nIn accordance with Title IX of the Education Amendments of 1972, the University of Massachusetts Amherst is committed to providing a safe learning environment for all students, free from all forms of discrimination, including sexual assault, sexual harassment, domestic violence, dating violence, stalking, and retaliation. A summary of available Title IX resources can be found at https://www.umass.edu/titleix/resources. If you need immediate support, free and confidential support is available 24/7 at the SASA Hotline: 413-545-0800."
   },
   {
     "objectID": "syllabus.html#diversity-and-inclusion-statement",
@@ -96,5 +96,47 @@
     "title": "Schedule",
     "section": "",
     "text": "“Metagnomes! They’re always on hand to help with mining sequence from those complicated microbiomes” - redpenblackpen by Jason McDermott\n\n\n\n\n\n\n\n\n\nDate\nDay\nTopic\n\n\n\n\nFeb 3\nWed\nLab 1 - Building a Reproducible Research Environment\n\n\nFeb 8\nMon\nWhat Does It Mean to Be a Bioinformaticist in the Age of AI?\n\n\nFeb 10\nWed\nLab 2 - Exploring Hop Brook\n\n\nFeb 15\nMon\nPresidents’ Day Holiday (no class)\n\n\nFeb 17\nWed*\nHow Do Scientists Build Credible Knowledge?\n\n\nFeb 22\nMon\nTime Series, Change, and Ecological Inference\n\n\nFeb 24\nWed\nLab 3 - Diversity and Community Structure\n\n\nMar 1\nMon\nWhat Makes an Ecological Explanation Convincing?\n\n\nMar 3\nWed\nLab 4 - Integrating Environmental Data\n\n\nMar 8\nMon\nFrom Taxa to Function\n\n\nMar 10\nWed\nLab 5 - Functional Metagenomics\n\n\nMar 15\nMon\nSpring Break (no class)\n\n\nMar 17\nWed\nSpring Break (no class)\n\n\nMar 22\nMon\nHow Do We Recognize Biological Patterns?\n\n\nMar 24\nWed\nLab 6 - Mid-Semester Research Workshop\n\n\nMar 29\nMon\nWhat Is a Species in the Genomic Era?\n\n\nMar 31\nWed\nLab 7 - Population Genomics and MAGs\n\n\nApr 5\nMon\nGenomes as Records of Evolutionary History\n\n\nApr 7\nWed\nLab 8 - Comparative Genomics\n\n\nApr 12\nMon\nWhat Evidence Demonstrates Adaptation?\n\n\nApr 14\nWed\nLab 9 - Phylogenomics\n\n\nApr 19\nMon\nPatriots’ Day Holiday (no class)\n\n\nApr 20\nTue*\nIntegrating Multiple Lines of Evidence\n\n\nApr 21\nWed\nLab 10 - Multi-Omics Integration\n\n\nApr 27\nMon\nCan We Trust AI?\n\n\nApr 29\nWed\nLab 11 - Evaluating AI-Assisted Science\n\n\nMay 3\nMon\nHow Scientific Arguments Are Constructed\n\n\nMay 5\nWed\nLab 12 - Manuscript Development\n\n\nMay 10\nMon\nWhat Have We Learned About Hop Brook?\n\n\nMay 12\nWed\nLab 13 - Hop Brook Research Symposium\n\n\n\nFeb 17 (Wed) runs on a Monday class schedule due to Presidents’ Day. Apr 20 (Tue) runs on a Monday class schedule due to Patriots’ Day."
+  },
+  {
+    "objectID": "syllabus.html#learning-objectives",
+    "href": "syllabus.html#learning-objectives",
+    "title": "Syllabus",
+    "section": "Learning Objectives",
+    "text": "Learning Objectives\nBy the end of this course, students will be able to:\n\nNavigate a Unix/Linux command line to manage files, run bioinformatics pipelines, and work on a high-performance computing cluster.\nWrite and interpret R code for importing, cleaning, visualizing, and statistically analyzing large biological datasets, using tidyverse, vegan, and related packages.\nUnderstand the structure and annotation of metagenomic data, including how the JGI annotates genes, pathways, and taxonomic profiles from shotgun metagenomes.\nAnalyze microbial community composition and diversity across a temporal gradient using amplicon (16S rRNA, ITS) and metagenomic data.\nIntegrate multiple data types (metagenomics, amplicons, stream chemistry, virus-host inference) to build multivariate ecological models.\nInterpret biological patterns in terms of evolutionary and ecological processes including seasonal succession, biogeochemical cycling, and virus-host dynamics.\nUse generative AI tools responsibly as coding and writing assistants, critically evaluating AI output and documenting AI use in scientific work.\nCollaborate on group research projects that meet the standards of publishable scientific work, including reproducible code, clear figures, and accurate interpretation.\nCommunicate findings in both a written manuscript format and an oral presentation appropriate for a scientific audience.\nConnect local ecology to broader questions about freshwater microbial biodiversity, watershed health, and drinking water quality."
+  },
+  {
+    "objectID": "syllabus.html#course-materials",
+    "href": "syllabus.html#course-materials",
+    "title": "Syllabus",
+    "section": "Course Materials",
+    "text": "Course Materials\nR for Data Science (2e) — available free online at https://r4ds.hadley.nz/. Used as a reference throughout the course.\nComputing: RStudio Server via Open OnDemand on the UMass Unity HPC cluster. No local software installation required beyond a web browser and SSH client.\nGenerative AI: The UMass GenAI platform is the recommended AI tool for this course. All students have unmetered access to standard-tier models. See the AI Policy section below.\nCanvas: Syllabus, assignments, due dates, and grading at https://umamherst.instructure.com/courses/.\nCourse Website: Labs, data documentation, and project materials at https://jeffreyblanchard.github.io/EvoGeno2027/. Materials remain accessible after the course ends.\nDiscord: For questions and discussion. Invite link: &lt;&gt; (you do not need to use your real name)."
+  },
+  {
+    "objectID": "syllabus.html#generative-ai-policy",
+    "href": "syllabus.html#generative-ai-policy",
+    "title": "Syllabus",
+    "section": "Generative AI Policy",
+    "text": "Generative AI Policy\nAI coding assistants (Claude, ChatGPT, GitHub Copilot, etc.) are permitted and encouraged as research tools. The UMass GenAI platform is recommended — all students have free access and course data stays within university systems. However, the goal of this course is to develop your capacity to think critically about code and biology, not to produce correct output by any means available. AI is fast and often right about syntax; it has no biological judgment. Your job is to supply that judgment.\nWhat this means in practice:\n\nDocument AI use in a brief note at the end of each assignment. Note where you disagreed with AI output and why.\nBe ready to be asked. During lab, the instructor may ask you to explain any line of code or figure you submit — what it does, why you made that choice, and what would happen if you changed it. If you cannot explain it, that is the feedback.\nSkeptic paragraph required. Every assignment that includes a biological interpretation must end with a short paragraph arguing against your own finding: what else could explain this pattern, and what evidence would falsify your interpretation?\nDo not submit AI-generated biological interpretations you cannot defend. Submitting an interpretation you cannot explain is an academic integrity violation.\n\nCourse Agent. Each student will build and maintain a personal course agent on the UMass GenAI platform, updated with new data types, methods, and constraints as the course progresses. The agent is a learning tool and a record of what you know."
+  },
+  {
+    "objectID": "syllabus.html#academic-integrity",
+    "href": "syllabus.html#academic-integrity",
+    "title": "Syllabus",
+    "section": "Academic Integrity",
+    "text": "Academic Integrity\nUMass Amherst is strongly committed to academic integrity, defined as completing all academic work without cheating, lying, stealing, or receiving unauthorized assistance. Academic dishonesty is prohibited in all programs of the University and includes cheating, fabrication, plagiarism, lying, and facilitating dishonesty. Sanctions may be imposed on any student who has committed an academic integrity infraction. All students have read and acknowledged the Commitment to Academic Integrity."
+  },
+  {
+    "objectID": "syllabus.html#diversity-and-inclusion",
+    "href": "syllabus.html#diversity-and-inclusion",
+    "title": "Syllabus",
+    "section": "Diversity and Inclusion",
+    "text": "Diversity and Inclusion\nA culturally diverse campus is integral to academic excellence. The University of Massachusetts Amherst is committed to policies that promote inclusiveness, social justice, and respect for all, regardless of race, color, religion, creed, gender, sexual orientation, age, national or ethnic origin, physical or mental disability, political belief or affiliation, marital status, veteran status, immigration status, gender identity and expression, or any other characteristic protected by state or federal law. I will acknowledge your gender pronoun preference as listed in SPIRE or communicated to me. For more information see the Office of Equity and Inclusion."
+  },
+  {
+    "objectID": "syllabus.html#wellness",
+    "href": "syllabus.html#wellness",
+    "title": "Syllabus",
+    "section": "Wellness",
+    "text": "Wellness\nI strongly encourage you to reach out if you are struggling. The Center for Counseling and Psychological Health and the Center for Women and Community provide support for students dealing with mental health challenges. Students experiencing financial insecurity may access short-term emergency loans through the Dean of Students Office."
   }
 ]
