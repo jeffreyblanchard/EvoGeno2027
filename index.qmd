@@ -4,9 +4,9 @@ title: "The Hop Brook Microbiome Project"
 
 The land and waters of the Quabbin Reservoir watershed have been home to the Nipmuc people for thousands of years, and to the communities of Dana, Enfield, Greenwich, and Prescott until the reservoir was created in the 1930s. Understanding this history — the people, the places, and the changes that shaped them — is part of understanding Hop Brook.
 
-Hop Brook is a tributary of the Quabbin and part of the One Health perspective that runs through this course: the health of humans, animals, and ecosystems is closely linked and interdependent. The microbes in this stream connect to the water in Boston taps, to the wildlife in the watershed, and to the people whose lives have been shaped by this landscape across generations.
-
 ![](images/hopp-brook-sunrise2.jpg)
 [Artwork by Patrick Zephyr](https://www.patrickzephyrphoto.com/)
+
+Hop Brook is a tributary of the Quabbin and part of the One Health perspective that runs through this course: the health of humans, animals, and ecosystems is closely linked and interdependent. The microbes in this stream connect to the water in Boston taps, to the wildlife in the watershed, and to the people whose lives have been shaped by this landscape across generations.
 
 This course uses an unpublished two-year time series from Hop Brook to train students in evolutionary genomics and bioinformatics. Hop Brook is a [National Ecological Observatory Network (NEON) aquatic site](https://www.neonscience.org/field-sites/hopb), and the dataset spans the full web of microscopic life in the stream: bacteria, archaea, fungi, and viruses, alongside two years of stream chemistry measurements. These communities have been shaped by the same forces that shaped this landscape — geology, hydrology, land use, and climate — and understanding them is part of understanding the watershed's past, present, and future. Group projects are aimed at producing a collaborative scientific manuscript.

@@ -2,8 +2,6 @@
 title: "Research Projects"
 ---
 
-![Joint Genome Institute sequencing facility](images/JGI_sequencers.jpg)
-
 This course is built around original, unpublished research. The data are real, the questions are open, and the analyses produced by student groups are genuine scientific contributions. This page describes the research approach, the dataset, and the manuscript that will emerge from the course.
 
 ---
@@ -12,7 +10,9 @@ This course is built around original, unpublished research. The data are real, t
 
 How do the microbial communities of a forested New England stream change across seasons and years, and what environmental, evolutionary, and ecological processes drive those changes?
 
-Hop Brook is a first-order tributary of the Quabbin Reservoir in New Salem, MA, monitored by the [National Ecological Observatory Network (NEON)](https://www.neonscience.org/field-sites/hopb). Between January 2023 and November 2024, NEON collected 17 samples at the site, each characterized by shotgun metagenomics, 16S rRNA and ITS amplicon sequencing, and stream chemistry measurements. The Joint Genome Institute (JGI) annotated the metagenomes, producing functional gene profiles, taxonomic assignments, metagenome-assembled genomes (MAGs), and viral sequence data with host predictions. This multi-omic time series is currently unpublished.
+Hop Brook is a first-order tributary of the Quabbin Reservoir in New Salem, MA, monitored by the [National Ecological Observatory Network (NEON)](https://www.neonscience.org/field-sites/hopb). Between January 2023 and November 2024, NEON collected 17 samples at the site, each characterized by shotgun metagenomics, 16S rRNA and ITS amplicon sequencing, and stream chemistry measurements. The Joint Genome Institute (JGI) sequenced DNA from the streams and annotated the metagenomes, producing functional gene profiles, taxonomic assignments, metagenome-assembled genomes (MAGs), and viral sequence data with host predictions. This multi-omic time series is currently unpublished.
+
+![Joint Genome Institute sequencing facility](images/JGI_sequencers.jpg)
 
 ---
 

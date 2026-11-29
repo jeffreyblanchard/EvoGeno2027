@@ -1,0 +1,43 @@
+---
+title: "Schedule"
+---
+"Metagnomes! They're always on hand to help with mining sequence from those complicated microbiomes" - [redpenblackpen by Jason McDermott](https://www.instagram.com/redpenblackpen/)
+
+![](images/redpenblackpen_metagnomes.png)
+
+| Date | Day | Topic |
+|--|-|-----------|
+| Feb 3 | Wed | Lab 1 - Building a Reproducible Research Environment |
+| Feb 8 | Mon | What Does It Mean to Be a Bioinformaticist in the Age of AI? |
+| Feb 10 | Wed | Lab 2 - Exploring Hop Brook |
+| Feb 15 | Mon | Presidents' Day Holiday (no class) |
+| Feb 17 | Wed* | How Do Scientists Build Credible Knowledge? |
+| Feb 22 | Mon | Time Series, Change, and Ecological Inference |
+| Feb 24 | Wed | Lab 3 - Diversity and Community Structure |
+| Mar 1 | Mon | What Makes an Ecological Explanation Convincing? |
+| Mar 3 | Wed | Lab 4 - Integrating Environmental Data |
+| Mar 8 | Mon | From Taxa to Function |
+| Mar 10 | Wed | Lab 5 - Functional Metagenomics |
+| Mar 15 | Mon | Spring Break (no class) |
+| Mar 17 | Wed | Spring Break (no class) |
+| Mar 22 | Mon | How Do We Recognize Biological Patterns? |
+| Mar 24 | Wed | Lab 6 - Mid-Semester Research Workshop |
+| Mar 29 | Mon | What Is a Species in the Genomic Era? |
+| Mar 31 | Wed | Lab 7 - Population Genomics and MAGs |
+| Apr 5 | Mon | Genomes as Records of Evolutionary History |
+| Apr 7 | Wed | Lab 8 - Comparative Genomics |
+| Apr 12 | Mon | What Evidence Demonstrates Adaptation? |
+| Apr 14 | Wed | Lab 9 - Phylogenomics |
+| Apr 19 | Mon | Patriots' Day Holiday (no class) |
+| Apr 20 | Tue* | Integrating Multiple Lines of Evidence |
+| Apr 21 | Wed | Lab 10 - Multi-Omics Integration |
+| Apr 27 | Mon | Can We Trust AI? |
+| Apr 29 | Wed | Lab 11 - Evaluating AI-Assisted Science |
+| May 3 | Mon | How Scientific Arguments Are Constructed |
+| May 5 | Wed | Lab 12 - Manuscript Development |
+| May 10 | Mon | What Have We Learned About Hop Brook? |
+| May 12 | Wed | Lab 13 - Hop Brook Research Symposium |
+
+*Feb 17 (Wed) runs on a Monday class schedule due to Presidents' Day.
+*Apr 20 (Tue) runs on a Monday class schedule due to Patriots' Day.
+

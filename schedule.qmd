@@ -1,43 +1,114 @@
 ---
 title: "Schedule"
 ---
+
 "Metagnomes! They're always on hand to help with mining sequence from those complicated microbiomes" - [redpenblackpen by Jason McDermott](https://www.instagram.com/redpenblackpen/)
 
 ![](images/redpenblackpen_metagnomes.png)
 
-| Date | Day | Topic |
-|--|-|-----------|
-| Feb 3 | Wed | Lab 1 - Building a Reproducible Research Environment |
-| Feb 8 | Mon | What Does It Mean to Be a Bioinformaticist in the Age of AI? |
-| Feb 10 | Wed | Lab 2 - Exploring Hop Brook |
-| Feb 15 | Mon | Presidents' Day Holiday (no class) |
-| Feb 17 | Wed* | How Do Scientists Build Credible Knowledge? |
-| Feb 22 | Mon | Time Series, Change, and Ecological Inference |
-| Feb 24 | Wed | Lab 3 - Diversity and Community Structure |
-| Mar 1 | Mon | What Makes an Ecological Explanation Convincing? |
-| Mar 3 | Wed | Lab 4 - Integrating Environmental Data |
-| Mar 8 | Mon | From Taxa to Function |
-| Mar 10 | Wed | Lab 5 - Functional Metagenomics |
-| Mar 15 | Mon | Spring Break (no class) |
-| Mar 17 | Wed | Spring Break (no class) |
-| Mar 22 | Mon | How Do We Recognize Biological Patterns? |
-| Mar 24 | Wed | Lab 6 - Mid-Semester Research Workshop |
-| Mar 29 | Mon | What Is a Species in the Genomic Era? |
-| Mar 31 | Wed | Lab 7 - Population Genomics and MAGs |
-| Apr 5 | Mon | Genomes as Records of Evolutionary History |
-| Apr 7 | Wed | Lab 8 - Comparative Genomics |
-| Apr 12 | Mon | What Evidence Demonstrates Adaptation? |
-| Apr 14 | Wed | Lab 9 - Phylogenomics |
-| Apr 19 | Mon | Patriots' Day Holiday (no class) |
-| Apr 20 | Tue* | Integrating Multiple Lines of Evidence |
-| Apr 21 | Wed | Lab 10 - Multi-Omics Integration |
-| Apr 27 | Mon | Can We Trust AI? |
-| Apr 29 | Wed | Lab 11 - Evaluating AI-Assisted Science |
-| May 3 | Mon | How Scientific Arguments Are Constructed |
-| May 5 | Wed | Lab 12 - Manuscript Development |
-| May 10 | Mon | What Have We Learned About Hop Brook? |
-| May 12 | Wed | Lab 13 - Hop Brook Research Symposium |
+```{=html}
+<table style="width:100%; border-collapse: collapse; font-size: 0.95em;">
+  <thead>
+    <tr style="background-color: #2c5f6e; color: white;">
+      <th style="padding: 8px 12px; text-align: left;">Date</th>
+      <th style="padding: 8px 12px; text-align: left;">Day</th>
+      <th style="padding: 8px 12px; text-align: left;">Topic</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr style="background-color: #d6eaf0;">
+      <td style="padding: 6px 12px;">Feb 3</td><td>Wed</td><td>Lab 1 - Building a Reproducible Research Environment</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px 12px;">Feb 8</td><td>Mon</td><td>What Does It Mean to Be a Bioinformaticist in the Age of AI?</td>
+    </tr>
+    <tr style="background-color: #d6eaf0;">
+      <td style="padding: 6px 12px;">Feb 10</td><td>Wed</td><td>Lab 2 - Exploring Hop Brook</td>
+    </tr>
+    <tr style="background-color: #f0f0f0; color: #888;">
+      <td style="padding: 6px 12px;">Feb 15</td><td>Mon</td><td>Presidents' Day Holiday (no class)</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px 12px;">Feb 17</td><td>Wed*</td><td>How Do Scientists Build Credible Knowledge?</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px 12px;">Feb 22</td><td>Mon</td><td>Time Series, Change, and Ecological Inference</td>
+    </tr>
+    <tr style="background-color: #d6eaf0;">
+      <td style="padding: 6px 12px;">Feb 24</td><td>Wed</td><td>Lab 3 - Diversity and Community Structure</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px 12px;">Mar 1</td><td>Mon</td><td>What Makes an Ecological Explanation Convincing?</td>
+    </tr>
+    <tr style="background-color: #d6eaf0;">
+      <td style="padding: 6px 12px;">Mar 3</td><td>Wed</td><td>Lab 4 - Integrating Environmental Data</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px 12px;">Mar 8</td><td>Mon</td><td>From Taxa to Function</td>
+    </tr>
+    <tr style="background-color: #d6eaf0;">
+      <td style="padding: 6px 12px;">Mar 10</td><td>Wed</td><td>Lab 5 - Functional Metagenomics</td>
+    </tr>
+    <tr style="background-color: #f0f0f0; color: #888;">
+      <td style="padding: 6px 12px;">Mar 15</td><td>Mon</td><td>Spring Break (no class)</td>
+    </tr>
+    <tr style="background-color: #f0f0f0; color: #888;">
+      <td style="padding: 6px 12px;">Mar 17</td><td>Wed</td><td>Spring Break (no class)</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px 12px;">Mar 22</td><td>Mon</td><td>How Do We Recognize Biological Patterns?</td>
+    </tr>
+    <tr style="background-color: #d6eaf0;">
+      <td style="padding: 6px 12px;">Mar 24</td><td>Wed</td><td>Lab 6 - Mid-Semester Research Workshop</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px 12px;">Mar 29</td><td>Mon</td><td>What Is a Species in the Genomic Era?</td>
+    </tr>
+    <tr style="background-color: #d6eaf0;">
+      <td style="padding: 6px 12px;">Mar 31</td><td>Wed</td><td>Lab 7 - Population Genomics and MAGs</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px 12px;">Apr 5</td><td>Mon</td><td>Genomes as Records of Evolutionary History</td>
+    </tr>
+    <tr style="background-color: #d6eaf0;">
+      <td style="padding: 6px 12px;">Apr 7</td><td>Wed</td><td>Lab 8 - Comparative Genomics</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px 12px;">Apr 12</td><td>Mon</td><td>What Evidence Demonstrates Adaptation?</td>
+    </tr>
+    <tr style="background-color: #d6eaf0;">
+      <td style="padding: 6px 12px;">Apr 14</td><td>Wed</td><td>Lab 9 - Phylogenomics</td>
+    </tr>
+    <tr style="background-color: #f0f0f0; color: #888;">
+      <td style="padding: 6px 12px;">Apr 19</td><td>Mon</td><td>Patriots' Day Holiday (no class)</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px 12px;">Apr 20</td><td>Tue*</td><td>Integrating Multiple Lines of Evidence</td>
+    </tr>
+    <tr style="background-color: #d6eaf0;">
+      <td style="padding: 6px 12px;">Apr 21</td><td>Wed</td><td>Lab 10 - Multi-Omics Integration</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px 12px;">Apr 27</td><td>Mon</td><td>Can We Trust AI?</td>
+    </tr>
+    <tr style="background-color: #d6eaf0;">
+      <td style="padding: 6px 12px;">Apr 29</td><td>Wed</td><td>Lab 11 - Evaluating AI-Assisted Science</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px 12px;">May 3</td><td>Mon</td><td>How Scientific Arguments Are Constructed</td>
+    </tr>
+    <tr style="background-color: #d6eaf0;">
+      <td style="padding: 6px 12px;">May 5</td><td>Wed</td><td>Lab 12 - Manuscript Development</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px 12px;">May 10</td><td>Mon</td><td>What Have We Learned About Hop Brook?</td>
+    </tr>
+    <tr style="background-color: #d6eaf0;">
+      <td style="padding: 6px 12px;">May 12</td><td>Wed</td><td>Lab 13 - Hop Brook Research Symposium</td>
+    </tr>
+  </tbody>
+</table>
+```
 
-*Feb 17 (Wed) runs on a Monday class schedule due to Presidents' Day.
+*Feb 17 (Wed) runs on a Monday class schedule due to Presidents' Day.\
 *Apr 20 (Tue) runs on a Monday class schedule due to Patriots' Day.
-

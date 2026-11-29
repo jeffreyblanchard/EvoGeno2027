@@ -4,11 +4,11 @@ title: "Syllabus"
 
 **BIOLOGY 476: Evolutionary Genomics & Bioinformatics - Spring 2027**
 
-![[Joint Genome Institute Mural - artist Nigel Sussman](https://jgi.doe.gov/science-stories/jgi25) ](images/JGI_MuralImage.png)
-
 ## Course Description
 
 An investigation of microbial ecology and evolution using real-world genomic datasets from the National Ecological Observatory Network (NEON), including sites adjacent to the Quabbin Reservoir. Students will develop and test biological hypotheses, analyze metagenomic and environmental time-series data, and communicate research findings using R, bioinformatics tools, high-performance computing, and AI-assisted workflows. The course emphasizes computational literacy, scientific reasoning, reproducible research, and the interpretation of genomic data in ecological and evolutionary contexts. Students work collaboratively on a semester-long research project that culminates in professional scientific presentations and a manuscript-style report.
+
+![[Joint Genome Institute Mural - artist Nigel Sussman](https://jgi.doe.gov/science-stories/jgi25) ](images/JGI_MuralImage.png)
 
 ## Learning Objectives
 
