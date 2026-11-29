@@ -4,8 +4,7 @@ title: "Syllabus"
 
 **BIOLOGY 476: Evolutionary Genomics & Bioinformatics - Spring 2027**
 
-![](images/JGI_MuralImage.png)
-Joint Genome Institute Mural by [Nigel Sussman](https://jgi.doe.gov/science-stories/jgi25)
+![[Joint Genome Institute Mural - artist Nigel Sussman](https://jgi.doe.gov/science-stories/jgi25) ](images/JGI_MuralImage.png)
 
 ## Course Description
 
