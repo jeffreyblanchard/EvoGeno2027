@@ -1,0 +1,92 @@
+---
+title: "Who Lives in Hop Brook?"
+---
+
+Hop Brook is a small stream in New Salem, MA, flowing through the Nipmuc homeland and into the Quabbin Reservoir — the primary drinking water supply for greater Boston and roughly 40 surrounding communities. Most people who drink Quabbin water have never heard of Hop Brook. This page is for them.
+
+The stream is teeming with microscopic life invisible to the naked eye: bacteria, archaea, fungi, and viruses that drive the chemical processes keeping the watershed healthy. This course is documenting that community for the first time, using two years of environmental DNA data collected by the [National Ecological Observatory Network (NEON)](https://www.neonscience.org/field-sites/hopb).
+
+This page is a living document, built and updated by students throughout the Spring 2027 semester. As each group completes their analyses, findings are added here in plain language for a general audience. Check back as the semester progresses.
+
+---
+
+## The Place
+
+Hop Brook drains a forested watershed in central Massachusetts, running through the towns of Shutesbury and New Salem before entering the Quabbin Reservoir. The surrounding landscape is predominantly mixed hardwood and conifer forest, with leaf litter, soil organic matter, and seasonal snowmelt shaping what flows into the stream.
+
+The [Quabbin Reservoir](https://en.wikipedia.org/wiki/Quabbin_Reservoir) was created between 1930 and 1939 by flooding the Swift River Valley, displacing the communities of Dana, Enfield, Greenwich, and Prescott. Before those towns, the watershed was the homeland of the Nipmuc people, whose name for this region — Nippenet, "the freshwater pond place" — reflects a relationship with these waters stretching back thousands of years. The name Quabbin itself comes from a Nipmuc word meaning "place of many waters."
+
+NEON has been collecting standardized biological and environmental data at Hop Brook since 2014, making it one of the most carefully monitored streams in New England.
+
+**Key facts about Hop Brook:**
+
+- Watershed land cover: predominantly forested
+- Stream type: first-order tributary (headwater stream)
+- NEON site code: HOPB
+- Downstream destination: Quabbin Reservoir → Wachusett Reservoir → greater Boston
+
+---
+
+## The Water
+
+NEON monitors Hop Brook's water chemistry continuously, measuring temperature, dissolved oxygen, specific conductance, and nitrate. This course analyzed 17 sampling events from January 2023 through November 2024.
+
+*Results to be added as the semester progresses.*
+
+---
+
+## Who Lives Here: Bacteria
+
+Bacteria are the most abundant and metabolically diverse organisms in Hop Brook. They drive the breakdown of leaf litter and organic matter, cycle nitrogen and carbon, and form the base of the stream's food web.
+
+*Results to be added as the semester progresses.*
+
+---
+
+## Who Lives Here: Archaea
+
+Archaea are a domain of single-celled life distinct from bacteria, often filling ecological niches involving extreme chemistry. In Hop Brook, archaea involved in nitrogen cycling may play important roles in regulating stream water quality.
+
+*Results to be added as the semester progresses.*
+
+---
+
+## Who Lives Here: Fungi
+
+Fungi are essential decomposers in forested streams. Aquatic hyphomycetes — fungi specially adapted to turbulent, cold water — colonize fallen leaves and break them down into forms that stream invertebrates and bacteria can use. Without fungi, the energy stored in autumn leaf litter would be largely unavailable to the rest of the food web.
+
+*Results to be added as the semester progresses.*
+
+---
+
+## Who Lives Here: Viruses
+
+Viruses are the most numerous biological entities in any aquatic system, and Hop Brook is no exception. They infect bacteria, fungi, and other microbes, controlling population sizes and influencing how carbon and nutrients flow through the community. This course is among the first to characterize the viral community of a NEON aquatic site.
+
+*Results to be added as the semester progresses.*
+
+---
+
+## Seasonal Patterns
+
+Does the Hop Brook microbial community change with the seasons? Early results suggest yes — but the story is more complex than a simple winter-to-summer shift.
+
+*Results to be added as the semester progresses.*
+
+---
+
+## Why It Matters
+
+The microbes in Hop Brook are not just scientifically interesting — they are part of what keeps Quabbin water clean. Bacteria and fungi break down organic matter before it reaches the reservoir. Nitrogen-cycling microbes regulate nutrient levels that, if too high, can fuel algal blooms downstream. Viruses keep microbial populations in balance.
+
+Understanding who lives in this stream, and how that community changes over time, is part of understanding the health of a watershed that millions of people depend on every day.
+
+---
+
+## About This Project
+
+This page is produced by students in Biology 476: Evolutionary Genomics & Bioinformatics at the University of Massachusetts Amherst, taught by [Prof. Jeffrey Blanchard](https://jeffreyblanchard.github.io/lab/). Data come from the [NEON Hop Brook site (HOPB)](https://www.neonscience.org/field-sites/hopb). Full scientific results are presented in the [Research](research.qmd) section of this site.
+
+**One Health resources:** [WHO](https://www.who.int/health-topics/one-health) · [CDC](https://www.cdc.gov/one-health/about/index.html) · [Africa CDC](https://africacdc.org/programme/surveillance-disease-intelligence/one-health/) · [EU](https://health.ec.europa.eu/one-health_en)
+
+**Quabbin resources:** [Friends of Quabbin](https://friendsofquabbin.org) · [History of the Quabbin](https://historyofmassachusetts.org/quabbin-reservoir-history/) · [Nipmuc Nation](https://en.wikipedia.org/wiki/Nipmuc)

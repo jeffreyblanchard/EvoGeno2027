@@ -1,0 +1,96 @@
+---
+title: "Research Projects"
+---
+
+This course is built around original, unpublished research. The data are real, the questions are open, and the analyses produced by student groups are genuine scientific contributions. This page describes the research approach, the dataset, and the manuscript that will emerge from the course.
+
+---
+
+## The Scientific Question
+
+How do the microbial communities of a forested New England stream change across seasons and years, and what environmental, evolutionary, and ecological processes drive those changes?
+
+Hop Brook is a first-order tributary of the Quabbin Reservoir in New Salem, MA, monitored by the [National Ecological Observatory Network (NEON)](https://www.neonscience.org/field-sites/hopb). Between January 2023 and November 2024, NEON collected 17 samples at the site, each characterized by shotgun metagenomics, 16S rRNA and ITS amplicon sequencing, and stream chemistry measurements. The Joint Genome Institute (JGI) annotated the metagenomes, producing functional gene profiles, taxonomic assignments, metagenome-assembled genomes (MAGs), and viral sequence data with host predictions. This multi-omic time series is currently unpublished.
+
+---
+
+## Why This Dataset Is Scientifically Valuable
+
+- **Multi-omic depth over time.** Paired metagenomes, amplicons, stream chemistry, MAGs, and viral data across 17 time points over two years from a single site is a rare combination in freshwater microbiology.
+- **NEON infrastructure enables continental comparison.** Standardized NEON protocols make Hop Brook findings comparable to dozens of other NEON aquatic sites across North America.
+- **Drinking water and public health relevance.** Hop Brook feeds the Quabbin Reservoir, the primary drinking water supply for greater Boston and approximately 40 surrounding communities.
+- **One Health context.** Climate-driven changes in freshwater microbial communities, virus-host dynamics, and biogeochemical cycling are active research frontiers with direct relevance to ecosystem, animal, and human health.
+- **The dataset is currently unpublished.** These analyses represent original contributions to the literature.
+
+---
+
+## Data Sources
+
+| Data type | Source | Time points |
+|---|---|---|
+| Shotgun metagenomes | JGI / NEON | 17 (Jan 2023 – Nov 2024) |
+| 16S rRNA amplicons (bacteria/archaea) | NEON | 17 |
+| ITS amplicons (fungi) | NEON | 17 |
+| Stream chemistry | NEON continuous sensors | Continuous |
+| Metagenome-assembled genomes (MAGs) | JGI annotation | 17 |
+| Viral sequences + host predictions | JGI / MVP pipeline + iPHoP | 17 |
+
+All processed data files are available to enrolled students in the class data directory on the UMass Unity HPC cluster.
+
+---
+
+## Analytical Approach
+
+The course introduces students to each data type sequentially, building toward an integrated multi-omic analysis. Key methods include:
+
+- **Community diversity and composition:** alpha- and beta-diversity metrics, PCoA ordination, PERMANOVA (vegan package in R)
+- **Environmental drivers:** constrained ordination (CCA/RDA), envfit
+- **Functional profiling:** COG category and KEGG ortholog summaries from JGI annotations
+- **MAG analysis:** quality filtering (CheckM), taxonomic assignment (GTDB-Tk), read recruitment as abundance
+- **Comparative genomics:** gene content comparison across MAG clades
+- **Phylogenomics:** marker gene phylogenies, visualization with ggtree
+- **Viral ecology:** reference genome coverage, host prediction, temporal abundance patterns
+- **Multi-omic integration:** constrained ordination and correlation across data types
+
+All analyses are conducted in R/RStudio on the UMass Unity HPC cluster, with reproducible Quarto documents and version-controlled code.
+
+---
+
+## Group Research Projects
+
+Student groups pursue one of eight research projects, each addressing a distinct aspect of the Hop Brook time series. Seven groups contribute to the collaborative manuscript (research track); one group produces a public-facing companion report for watershed stakeholders (outreach track, see [Who Lives in Hop Brook?](outreach.qmd)).
+
+**Research track project themes:**
+
+1. Seasonal succession of bacterial communities
+2. Functional gene dynamics and biogeochemical cycling
+3. Fungal community dynamics (ITS amplicons)
+4. Viral diversity and temporal dynamics
+5. Virus-host covariation
+6. Environmental drivers of community composition
+7. Year-over-year comparison (2023 vs. 2024)
+
+Each group produces reproducible R code, publication-quality figures, and a Results + Methods manuscript section.
+
+---
+
+## The Collaborative Manuscript
+
+At the end of the semester, the instructor will compile the groups' Results and Methods sections, figures, and an Introduction and Discussion into a draft manuscript for submission to a peer-reviewed journal. Students who make substantial contributions will be offered co-authorship. The goal is submission within 6–12 months of the course ending.
+
+All student code will be deposited in a shared GitHub repository under an open license.
+
+---
+
+## Guest Lecturers
+
+- **Hugh Cross** — Microbial Staff Scientist, NEON: aquatic microbial sampling protocols, metadata, and the pipeline from stream sample to JGI annotation (Feb 24 lab)
+- **Simon Roux** — Research Scientist, Joint Genome Institute: viral metagenomics, reference genome databases, and iPHoP host prediction (Apr 14 lab)
+
+---
+
+## Related Work
+
+This course connects to ongoing NEON-based research at the continental scale. The 2025 NEON Convergence Summit, held in Boulder, CO, produced a manuscript (in preparation) identifying key opportunities for NEON data to advance continental-scale biology — including the need for more integrated microbial community analyses in aquatic systems.
+
+Prof. Blanchard's lab works with NEON soil metagenome data at the Harvard Forest (HARV) site and at continental scale, providing broader context for the Hop Brook aquatic analyses.

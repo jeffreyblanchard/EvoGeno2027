@@ -12,6 +12,10 @@ website:
         text: Syllabus
       - href: schedule.qmd
         text: Schedule
+      - href: research.qmd
+        text: Research
+      - href: outreach.qmd
+        text: Outreach
   page-footer:
     left: "[Course GitHub repo](https://github.com/jeffreyblanchard/EvoGeno2027)"
 

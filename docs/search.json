@@ -138,5 +138,138 @@
     "title": "Syllabus",
     "section": "Wellness",
     "text": "Wellness\nI strongly encourage you to reach out if you are struggling. The Center for Counseling and Psychological Health and the Center for Women and Community provide support for students dealing with mental health challenges. Students experiencing financial insecurity may access short-term emergency loans through the Dean of Students Office."
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research Projects",
+    "section": "",
+    "text": "This course is built around original, unpublished research. The data are real, the questions are open, and the analyses produced by student groups are genuine scientific contributions. This page describes the research approach, the dataset, and the manuscript that will emerge from the course."
+  },
+  {
+    "objectID": "research.html#the-scientific-question",
+    "href": "research.html#the-scientific-question",
+    "title": "Research Projects",
+    "section": "The Scientific Question",
+    "text": "The Scientific Question\nHow do the microbial communities of a forested New England stream change across seasons and years, and what environmental, evolutionary, and ecological processes drive those changes?\nHop Brook is a first-order tributary of the Quabbin Reservoir in New Salem, MA, monitored by the National Ecological Observatory Network (NEON). Between January 2023 and November 2024, NEON collected 17 samples at the site, each characterized by shotgun metagenomics, 16S rRNA and ITS amplicon sequencing, and stream chemistry measurements. The Joint Genome Institute (JGI) annotated the metagenomes, producing functional gene profiles, taxonomic assignments, metagenome-assembled genomes (MAGs), and viral sequence data with host predictions. This multi-omic time series is currently unpublished."
+  },
+  {
+    "objectID": "research.html#why-this-dataset-is-scientifically-valuable",
+    "href": "research.html#why-this-dataset-is-scientifically-valuable",
+    "title": "Research Projects",
+    "section": "Why This Dataset Is Scientifically Valuable",
+    "text": "Why This Dataset Is Scientifically Valuable\n\nMulti-omic depth over time. Paired metagenomes, amplicons, stream chemistry, MAGs, and viral data across 17 time points over two years from a single site is a rare combination in freshwater microbiology.\nNEON infrastructure enables continental comparison. Standardized NEON protocols make Hop Brook findings comparable to dozens of other NEON aquatic sites across North America.\nDrinking water and public health relevance. Hop Brook feeds the Quabbin Reservoir, the primary drinking water supply for greater Boston and approximately 40 surrounding communities.\nOne Health context. Climate-driven changes in freshwater microbial communities, virus-host dynamics, and biogeochemical cycling are active research frontiers with direct relevance to ecosystem, animal, and human health.\nThe dataset is currently unpublished. These analyses represent original contributions to the literature."
+  },
+  {
+    "objectID": "research.html#data-sources",
+    "href": "research.html#data-sources",
+    "title": "Research Projects",
+    "section": "Data Sources",
+    "text": "Data Sources\n\n\n\nData type\nSource\nTime points\n\n\n\n\nShotgun metagenomes\nJGI / NEON\n17 (Jan 2023 – Nov 2024)\n\n\n16S rRNA amplicons (bacteria/archaea)\nNEON\n17\n\n\nITS amplicons (fungi)\nNEON\n17\n\n\nStream chemistry\nNEON continuous sensors\nContinuous\n\n\nMetagenome-assembled genomes (MAGs)\nJGI annotation\n17\n\n\nViral sequences + host predictions\nJGI / MVP pipeline + iPHoP\n17\n\n\n\nAll processed data files are available to enrolled students in the class data directory on the UMass Unity HPC cluster."
+  },
+  {
+    "objectID": "research.html#analytical-approach",
+    "href": "research.html#analytical-approach",
+    "title": "Research Projects",
+    "section": "Analytical Approach",
+    "text": "Analytical Approach\nThe course introduces students to each data type sequentially, building toward an integrated multi-omic analysis. Key methods include:\n\nCommunity diversity and composition: alpha- and beta-diversity metrics, PCoA ordination, PERMANOVA (vegan package in R)\nEnvironmental drivers: constrained ordination (CCA/RDA), envfit\nFunctional profiling: COG category and KEGG ortholog summaries from JGI annotations\nMAG analysis: quality filtering (CheckM), taxonomic assignment (GTDB-Tk), read recruitment as abundance\nComparative genomics: gene content comparison across MAG clades\nPhylogenomics: marker gene phylogenies, visualization with ggtree\nViral ecology: reference genome coverage, host prediction, temporal abundance patterns\nMulti-omic integration: constrained ordination and correlation across data types\n\nAll analyses are conducted in R/RStudio on the UMass Unity HPC cluster, with reproducible Quarto documents and version-controlled code."
+  },
+  {
+    "objectID": "research.html#group-research-projects",
+    "href": "research.html#group-research-projects",
+    "title": "Research Projects",
+    "section": "Group Research Projects",
+    "text": "Group Research Projects\nStudent groups pursue one of eight research projects, each addressing a distinct aspect of the Hop Brook time series. Seven groups contribute to the collaborative manuscript (research track); one group produces a public-facing companion report for watershed stakeholders (outreach track, see Who Lives in Hop Brook?).\nResearch track project themes:\n\nSeasonal succession of bacterial communities\nFunctional gene dynamics and biogeochemical cycling\nFungal community dynamics (ITS amplicons)\nViral diversity and temporal dynamics\nVirus-host covariation\nEnvironmental drivers of community composition\nYear-over-year comparison (2023 vs. 2024)\n\nEach group produces reproducible R code, publication-quality figures, and a Results + Methods manuscript section."
+  },
+  {
+    "objectID": "research.html#the-collaborative-manuscript",
+    "href": "research.html#the-collaborative-manuscript",
+    "title": "Research Projects",
+    "section": "The Collaborative Manuscript",
+    "text": "The Collaborative Manuscript\nAt the end of the semester, the instructor will compile the groups’ Results and Methods sections, figures, and an Introduction and Discussion into a draft manuscript for submission to a peer-reviewed journal. Students who make substantial contributions will be offered co-authorship. The goal is submission within 6–12 months of the course ending.\nAll student code will be deposited in a shared GitHub repository under an open license."
+  },
+  {
+    "objectID": "research.html#guest-lecturers",
+    "href": "research.html#guest-lecturers",
+    "title": "Research Projects",
+    "section": "Guest Lecturers",
+    "text": "Guest Lecturers\n\nHugh Cross — Microbial Staff Scientist, NEON: aquatic microbial sampling protocols, metadata, and the pipeline from stream sample to JGI annotation (Feb 24 lab)\nSimon Roux — Research Scientist, Joint Genome Institute: viral metagenomics, reference genome databases, and iPHoP host prediction (Apr 14 lab)"
+  },
+  {
+    "objectID": "research.html#related-work",
+    "href": "research.html#related-work",
+    "title": "Research Projects",
+    "section": "Related Work",
+    "text": "Related Work\nThis course connects to ongoing NEON-based research at the continental scale. The 2025 NEON Convergence Summit, held in Boulder, CO, produced a manuscript (in preparation) identifying key opportunities for NEON data to advance continental-scale biology — including the need for more integrated microbial community analyses in aquatic systems.\nProf. Blanchard’s lab works with NEON soil metagenome data at the Harvard Forest (HARV) site and at continental scale, providing broader context for the Hop Brook aquatic analyses."
+  },
+  {
+    "objectID": "outreach.html",
+    "href": "outreach.html",
+    "title": "Who Lives in Hop Brook?",
+    "section": "",
+    "text": "Hop Brook is a small stream in New Salem, MA, flowing through the Nipmuc homeland and into the Quabbin Reservoir — the primary drinking water supply for greater Boston and roughly 40 surrounding communities. Most people who drink Quabbin water have never heard of Hop Brook. This page is for them.\nThe stream is teeming with microscopic life invisible to the naked eye: bacteria, archaea, fungi, and viruses that drive the chemical processes keeping the watershed healthy. This course is documenting that community for the first time, using two years of environmental DNA data collected by the National Ecological Observatory Network (NEON).\nThis page is a living document, built and updated by students throughout the Spring 2027 semester. As each group completes their analyses, findings are added here in plain language for a general audience. Check back as the semester progresses."
+  },
+  {
+    "objectID": "outreach.html#the-place",
+    "href": "outreach.html#the-place",
+    "title": "Who Lives in Hop Brook?",
+    "section": "The Place",
+    "text": "The Place\nHop Brook drains a forested watershed in central Massachusetts, running through the towns of Shutesbury and New Salem before entering the Quabbin Reservoir. The surrounding landscape is predominantly mixed hardwood and conifer forest, with leaf litter, soil organic matter, and seasonal snowmelt shaping what flows into the stream.\nThe Quabbin Reservoir was created between 1930 and 1939 by flooding the Swift River Valley, displacing the communities of Dana, Enfield, Greenwich, and Prescott. Before those towns, the watershed was the homeland of the Nipmuc people, whose name for this region — Nippenet, “the freshwater pond place” — reflects a relationship with these waters stretching back thousands of years. The name Quabbin itself comes from a Nipmuc word meaning “place of many waters.”\nNEON has been collecting standardized biological and environmental data at Hop Brook since 2014, making it one of the most carefully monitored streams in New England.\nKey facts about Hop Brook:\n\nWatershed land cover: predominantly forested\nStream type: first-order tributary (headwater stream)\nNEON site code: HOPB\nDownstream destination: Quabbin Reservoir → Wachusett Reservoir → greater Boston"
+  },
+  {
+    "objectID": "outreach.html#the-water",
+    "href": "outreach.html#the-water",
+    "title": "Who Lives in Hop Brook?",
+    "section": "The Water",
+    "text": "The Water\nNEON monitors Hop Brook’s water chemistry continuously, measuring temperature, dissolved oxygen, specific conductance, and nitrate. This course analyzed 17 sampling events from January 2023 through November 2024.\nResults to be added as the semester progresses."
+  },
+  {
+    "objectID": "outreach.html#who-lives-here-bacteria",
+    "href": "outreach.html#who-lives-here-bacteria",
+    "title": "Who Lives in Hop Brook?",
+    "section": "Who Lives Here: Bacteria",
+    "text": "Who Lives Here: Bacteria\nBacteria are the most abundant and metabolically diverse organisms in Hop Brook. They drive the breakdown of leaf litter and organic matter, cycle nitrogen and carbon, and form the base of the stream’s food web.\nResults to be added as the semester progresses."
+  },
+  {
+    "objectID": "outreach.html#who-lives-here-archaea",
+    "href": "outreach.html#who-lives-here-archaea",
+    "title": "Who Lives in Hop Brook?",
+    "section": "Who Lives Here: Archaea",
+    "text": "Who Lives Here: Archaea\nArchaea are a domain of single-celled life distinct from bacteria, often filling ecological niches involving extreme chemistry. In Hop Brook, archaea involved in nitrogen cycling may play important roles in regulating stream water quality.\nResults to be added as the semester progresses."
+  },
+  {
+    "objectID": "outreach.html#who-lives-here-fungi",
+    "href": "outreach.html#who-lives-here-fungi",
+    "title": "Who Lives in Hop Brook?",
+    "section": "Who Lives Here: Fungi",
+    "text": "Who Lives Here: Fungi\nFungi are essential decomposers in forested streams. Aquatic hyphomycetes — fungi specially adapted to turbulent, cold water — colonize fallen leaves and break them down into forms that stream invertebrates and bacteria can use. Without fungi, the energy stored in autumn leaf litter would be largely unavailable to the rest of the food web.\nResults to be added as the semester progresses."
+  },
+  {
+    "objectID": "outreach.html#who-lives-here-viruses",
+    "href": "outreach.html#who-lives-here-viruses",
+    "title": "Who Lives in Hop Brook?",
+    "section": "Who Lives Here: Viruses",
+    "text": "Who Lives Here: Viruses\nViruses are the most numerous biological entities in any aquatic system, and Hop Brook is no exception. They infect bacteria, fungi, and other microbes, controlling population sizes and influencing how carbon and nutrients flow through the community. This course is among the first to characterize the viral community of a NEON aquatic site.\nResults to be added as the semester progresses."
+  },
+  {
+    "objectID": "outreach.html#seasonal-patterns",
+    "href": "outreach.html#seasonal-patterns",
+    "title": "Who Lives in Hop Brook?",
+    "section": "Seasonal Patterns",
+    "text": "Seasonal Patterns\nDoes the Hop Brook microbial community change with the seasons? Early results suggest yes — but the story is more complex than a simple winter-to-summer shift.\nResults to be added as the semester progresses."
+  },
+  {
+    "objectID": "outreach.html#why-it-matters",
+    "href": "outreach.html#why-it-matters",
+    "title": "Who Lives in Hop Brook?",
+    "section": "Why It Matters",
+    "text": "Why It Matters\nThe microbes in Hop Brook are not just scientifically interesting — they are part of what keeps Quabbin water clean. Bacteria and fungi break down organic matter before it reaches the reservoir. Nitrogen-cycling microbes regulate nutrient levels that, if too high, can fuel algal blooms downstream. Viruses keep microbial populations in balance.\nUnderstanding who lives in this stream, and how that community changes over time, is part of understanding the health of a watershed that millions of people depend on every day."
+  },
+  {
+    "objectID": "outreach.html#about-this-project",
+    "href": "outreach.html#about-this-project",
+    "title": "Who Lives in Hop Brook?",
+    "section": "About This Project",
+    "text": "About This Project\nThis page is produced by students in Biology 476: Evolutionary Genomics & Bioinformatics at the University of Massachusetts Amherst, taught by Prof. Jeffrey Blanchard. Data come from the NEON Hop Brook site (HOPB). Full scientific results are presented in the Research section of this site.\nOne Health resources: WHO · CDC · Africa CDC · EU\nQuabbin resources: Friends of Quabbin · History of the Quabbin · Nipmuc Nation"
   }
 ]
