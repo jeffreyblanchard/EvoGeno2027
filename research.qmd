@@ -2,6 +2,8 @@
 title: "Research Projects"
 ---
 
+![Joint Genome Institute sequencing facility](images/JGI_sequencers.jpg)
+
 This course is built around original, unpublished research. The data are real, the questions are open, and the analyses produced by student groups are genuine scientific contributions. This page describes the research approach, the dataset, and the manuscript that will emerge from the course.
 
 ---
