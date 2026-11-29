@@ -3,7 +3,7 @@ project:
   output-dir: docs
 
 website:
-  title: "Hop Brook Metagenomics Project"
+  title: "Hop Brook Microbiome Project"
   navbar:
     left:
       - href: index.qmd
