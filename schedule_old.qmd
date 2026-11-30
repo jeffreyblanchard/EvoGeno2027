@@ -11,7 +11,7 @@ title: "Schedule"
 | Feb 8 | Mon | What Does It Mean to Be a Bioinformaticist in the Age of AI? |
 | Feb 10 | Wed | Lab 2 - Exploring Hop Brook |
 | Feb 15 | Mon | Presidents' Day Holiday (no class) |
-| Feb 17 | Wed* | How Do Scientists Build Credible Knowledge? |
+| Feb 17 | Wed* | How Do Scientists Build Credible Knowledge? What obligations do we have when making claims about systems we do not fully understand? |
 | Feb 22 | Mon | Time Series, Change, and Ecological Inference |
 | Feb 24 | Wed | Lab 3 - Diversity and Community Structure |
 | Mar 1 | Mon | What Makes an Ecological Explanation Convincing? |

@@ -21,9 +21,10 @@ By the end of this course, students will be able to:
 5. **Integrate multiple data types** (metagenomics, amplicons, stream chemistry, virus-host inference) to build multivariate ecological models.
 6. **Interpret biological patterns** in terms of evolutionary and ecological processes including seasonal succession, biogeochemical cycling, and virus-host dynamics.
 7. **Use generative AI tools responsibly** as coding and writing assistants, critically evaluating AI output and documenting AI use in scientific work.
-8. **Collaborate on group research projects** that meet the standards of publishable scientific work, including reproducible code, clear figures, and accurate interpretation.
-9. **Communicate findings** in both a written manuscript format and an oral presentation appropriate for a scientific audience.
-10. **Connect local ecology to broader questions** about freshwater microbial biodiversity, watershed health, and drinking water quality.
+8. **Publish reproducible research** that meet the standards of publishable scientific work, including reproducible code, clear figures, and accurate interpretation.
+9. **Collaborate on group research projects** Understand how scientific knowledge emerges through collaboration, reproducibility, and the integration of multiple perspectives and lines of evidence.
+10. **Communicate findings** in both a written manuscript format and an oral presentation appropriate for a scientific audience.
+11. **Connect local ecology to broader questions** about freshwater microbial biodiversity, watershed health, and drinking water quality.
 
 ## When and Where
 
