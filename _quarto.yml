@@ -10,7 +10,7 @@ website:
         text: Home
       - href: syllabus.qmd
         text: Syllabus
-      - href: schedule_old.qmd
+      - href: schedule.qmd
         text: Schedule
       - href: research.qmd
         text: Research
