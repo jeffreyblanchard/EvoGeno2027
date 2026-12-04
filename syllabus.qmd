@@ -46,15 +46,17 @@ Pronouns: he/him or they/them\
 
 **R for Data Science (2e)** — available free online at <https://r4ds.hadley.nz/>. Used as a reference throughout the course.
 
-**Computing:** RStudio Server via Open OnDemand on the UMass Unity HPC cluster. No local software installation required beyond a web browser and SSH client.
+**Computing:** RStudio Server via Open OnDemand on the [UMass Unity HPC cluster](https://account.unityhpc.org/). No local software installation required beyond a web browser and SSH client.
 
 **Generative AI:** The [UMass GenAI platform](https://www.umass.edu/it) is the recommended AI tool for this course. All students have unmetered access to standard-tier models. See the AI Policy section below.
 
-**Canvas:** Syllabus, assignments, due dates, and grading at <https://umamherst.instructure.com/courses/>.
+**Canvas:** Syllabus, assignments, due dates, and grading at [UMass Canvas](https://umamherst.instructure.com/courses/43697).
 
-**Course Website:** Labs, data documentation, and project materials at <https://jeffreyblanchard.github.io/EvoGeno2027/>. Materials remain accessible after the course ends.
+**Course GitHub website:** Labs, data documentation, and project materials at [Hop Brook GitHub website](https://jeffreyblanchard.github.io/EvoGeno2027/). Materials remain accessible after the course ends.
 
-**Discord:** For questions and discussion. Invite link: \<\> (you do not need to use your real name).
+**Discord:** For questions and discussion. See [Canvas](https://umamherst.instructure.com/courses/43697) for the invite link. You do not need to use your real name.
+
+**Discord:** For questions and discussion. See [Canvas](https://umamherst.instructure.com/courses/43697) for the invite link. You do not need to use your real name.
 
 ## Grading
 
